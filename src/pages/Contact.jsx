@@ -1,5 +1,4 @@
-import { Mail, MapPin, Phone } from 'lucide-react'
-import FacebookIcon from '../components/FacebookIcon'
+import { Mail, MapPin, Phone, ThumbsUp } from 'lucide-react'
 import PageHeader from '../components/PageHeader'
 import { FadeUp, Section } from '../components/Section'
 import { address, contacts, social } from '../data/site'
@@ -51,7 +50,7 @@ export default function Contact() {
             rel="noreferrer"
             className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-6 py-3 text-sm font-semibold text-slate-900 shadow-sm transition hover:bg-slate-50"
           >
-            <FacebookIcon className="size-4" /> Facebook
+            <ThumbsUp className="size-4" /> Facebook
           </a>
         </div>
       </Section>

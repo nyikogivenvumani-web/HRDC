@@ -39,11 +39,12 @@ export const extendedStaff = [
 ]
 
 // Strategy Document page: downloadable documents (links point to the live PDFs). Titles and button labels as on the live page.
+// `icon` picks the card's lucide icon (see docIcons in src/pages/StrategyDocument.jsx).
 export const strategyDocuments = [
-  { title: 'Master Skills Plan for South Africa 2025–2030', href: `${LIVE}/wp-content/uploads/2026/04/MSP.pdf`, button: 'View MSP PDF' },
-  { title: 'The Reconceptualised Human Resource Development Strategy of South Africa 2025–2035', href: `${LIVE}/wp-content/uploads/2026/04/Reconceptualised-HRD-Strategy.pdf`, button: 'View Strategy PDF' },
-  { title: 'The Human Resource Development Strategy Towards 2030', href: `${LIVE}/wp-content/uploads/2018/02/HRD-Strategy-Towards-2030-web.pdf`, button: 'Download Strategy Towards 2030' },
-  { title: 'HRDC Strategy Document', href: `${LIVE}/wp-content/uploads/HRDC-Strategy-Document.pdf`, button: 'Download Strategy Document' },
+  { title: 'Master Skills Plan for South Africa 2025–2030', href: `${LIVE}/wp-content/uploads/2026/04/MSP.pdf`, button: 'View MSP PDF', icon: 'plan' },
+  { title: 'The Reconceptualised Human Resource Development Strategy of South Africa 2025–2035', href: `${LIVE}/wp-content/uploads/2026/04/Reconceptualised-HRD-Strategy.pdf`, button: 'View Strategy PDF', icon: 'idea' },
+  { title: 'The Human Resource Development Strategy Towards 2030', href: `${LIVE}/wp-content/uploads/2018/02/HRD-Strategy-Towards-2030-web.pdf`, button: 'Download Strategy Towards 2030', icon: 'target' },
+  { title: 'HRDC Strategy Document', href: `${LIVE}/wp-content/uploads/HRDC-Strategy-Document.pdf`, button: 'Download Strategy Document', icon: 'book' },
 ]
 
 // News & Media, newest first. Titles: verify. Author on all posts: "HRDC Digital".

@@ -1,8 +1,11 @@
-import { Download, Eye, FileText } from 'lucide-react'
+import { BookOpen, ClipboardList, Download, Eye, FileText, Lightbulb, Target } from 'lucide-react'
 import PageHeader from '../components/PageHeader'
 import { Card, FadeUp, Section, SectionHeading, Text } from '../components/Section'
 import { strategyDocument as page } from '../data/pages'
 import { strategyDocuments } from '../data/lists'
+
+// One lucide icon per document (the `icon` field in src/data/lists.js). FileText is the fallback.
+const docIcons = { plan: ClipboardList, idea: Lightbulb, target: Target, book: BookOpen }
 
 export default function StrategyDocument() {
   const { intro, challenges, newStrategy, body, quote, closing, callToAction } = page
@@ -72,6 +75,7 @@ export default function StrategyDocument() {
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {strategyDocuments.map((doc, i) => {
             const ButtonIcon = doc.button.startsWith('View') ? Eye : Download
+            const DocIcon = docIcons[doc.icon] ?? FileText
             return (
               <FadeUp key={doc.href} delay={(i % 2) * 0.1} className="h-full">
                 <a
@@ -82,7 +86,7 @@ export default function StrategyDocument() {
                 >
                   <div className="flex items-start gap-5">
                     <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-brand-600 text-white shadow-lg shadow-brand-600/20">
-                      <FileText className="size-7" />
+                      <DocIcon className="size-7" />
                     </span>
                     <h3 className="pt-1 text-lg font-bold leading-snug text-slate-900 group-hover:text-brand-600">{doc.title}</h3>
                   </div>

@@ -1,5 +1,4 @@
-import FacebookIcon from './FacebookIcon'
-import { Mail, MapPin, Phone } from 'lucide-react'
+import { Mail, MapPin, Phone, ThumbsUp } from 'lucide-react'
 import { footerLinks, navigation } from '../data/navigation'
 import { address, contacts, copyright, social } from '../data/site'
 import SmartLink from './SmartLink'
@@ -16,10 +15,10 @@ export default function Footer() {
             href={social.facebook}
             target="_blank"
             rel="noreferrer"
-            aria-label="Facebook"
-            className="mt-6 inline-flex size-10 items-center justify-center rounded-full bg-white/10 transition hover:bg-brand-600"
+            className="mt-6 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-medium text-white transition hover:bg-brand-600"
           >
-            <FacebookIcon className="size-5" />
+            {/* lucide has no brand logos, so a "like" icon plus the word Facebook */}
+            <ThumbsUp className="size-4" /> Facebook
           </a>
         </div>
 
