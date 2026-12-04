@@ -31,23 +31,24 @@ export const navigation = [
     children: [
       { label: 'Reports', to: '/category/reports' },
       { label: 'News & Media', to: '/news-media' },
-      { label: 'Publications & Reports', href: `${LIVE}/services/sa-cyril-ramaphosa-address-during-national-assembly/` },
-      { label: 'Research Reports', href: `${LIVE}/services/alignment-of-sector-skills-planning-to-the-ngp/` },
-      { label: 'Articles', href: `${LIVE}/category/articles/` },
+      { label: 'Publications & Reports', to: '/publications-reports' },
+      { label: 'Research Reports', to: '/research-reports' },
+      { label: 'Articles', to: '/category/articles' },
     ],
   },
   {
     label: 'Conference',
     children: [
-      { label: 'Worker Education', href: `${LIVE}/Conference/` },
+      { label: 'Worker Education', to: '/Conference' },
       {
         label: 'Summit',
         children: [
-          { label: '1st HRDC Summit 2014', href: `${LIVE}/summit2014` },
-          { label: '2nd HRDC Summit 2016', href: `${LIVE}/summit2016/` },
-          { label: '3RD HRDC Summit 2018', href: `${LIVE}/generic/3rdHRDCSummit/` },
+          { label: '1st HRDC Summit 2014', to: '/summit2014' },
+          { label: '2nd HRDC Summit 2016', to: '/summit2016' },
+          { label: '3RD HRDC Summit 2018', to: '/generic/3rdHRDCSummit' },
+          // Separate site (its security certificate was failing when checked on 2026-12-04).
           { label: '4th HRDC Summit 2021', href: 'https://summit-2021.hrdcsa.org.za/' },
-          { label: '5th HRDC Summit 2026', href: `${LIVE}/generic/5thHRDCSummit/` },
+          { label: '5th HRDC Summit 2026', to: '/generic/5thHRDCSummit' },
         ],
       },
     ],

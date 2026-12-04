@@ -1,10 +1,16 @@
 import { Mail, MapPin, Phone, ThumbsUp } from 'lucide-react'
 import PageHeader from '../components/PageHeader'
+import ContactForm from '../components/ContactForm'
 import { FadeUp, Section } from '../components/Section'
 import { address, contacts, social } from '../data/site'
 
-// The contact form is left out until the client confirms how messages should be received.
-// The live site's form fields, for when it is added: Your Name (required), Your Email (required), Subject, Your Message.
+// Same fields and labels as the live site's contact form.
+const FIELDS = [
+  { name: 'name', label: 'Your Name (required)', required: true },
+  { name: 'email', label: 'Your Email (required)', type: 'email', required: true },
+  { name: 'subject', label: 'Subject', wide: true },
+  { name: 'message', label: 'Your Message', textarea: true },
+]
 
 export default function Contact() {
   return (
@@ -53,6 +59,12 @@ export default function Contact() {
             <ThumbsUp className="size-4" /> Facebook
           </a>
         </div>
+
+        <FadeUp className="mx-auto mt-16 max-w-3xl">
+          <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:p-10">
+            <ContactForm fields={FIELDS} formName="HRDC contact form" />
+          </div>
+        </FadeUp>
       </Section>
     </>
   )

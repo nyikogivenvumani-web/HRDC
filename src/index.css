@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* Styles for long article text (news posts, report and document pages): the `prose` class. */
+@plugin "@tailwindcss/typography";
 
 /*
   Design tokens.

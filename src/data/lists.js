@@ -1,6 +1,5 @@
-// Lists from hrdcsa.org.za: staff, documents, news and reports.
-// TODO-CONTENT: titles marked "verify" were read by a tool that may have shortened them.
-// Check each one against the screenshots and correct it to the exact live-site wording.
+// Lists from hrdcsa.org.za: Secretariat staff and strategy documents.
+// News, reports and articles are in src/data/posts.js; Publications and Research Reports in src/data/documents.js.
 
 const LIVE = 'https://hrdcsa.org.za'
 
@@ -46,31 +45,3 @@ export const strategyDocuments = [
   { title: 'The Human Resource Development Strategy Towards 2030', href: `${LIVE}/wp-content/uploads/2018/02/HRD-Strategy-Towards-2030-web.pdf`, button: 'Download Strategy Towards 2030', icon: 'target' },
   { title: 'HRDC Strategy Document', href: `${LIVE}/wp-content/uploads/HRDC-Strategy-Document.pdf`, button: 'Download Strategy Document', icon: 'book' },
 ]
-
-// News & Media, newest first. Titles: verify. Author on all posts: "HRDC Digital".
-export const news = [
-  { title: 'HRDC Annual Report 2024 | 2025', date: '25 November 2026', href: `${LIVE}/2026/11/25/hrdc-annual-report-2024-2025/` },
-  { title: 'Minister Bhuti Manamela Speech', date: '22 April 2026', href: `${LIVE}/2026/04/22/deputy-minister-bhuti-manamela-speech/` },
-  { title: 'HRDC Deputy President Speech', date: '20 April 2026', href: `${LIVE}/2026/04/20/hrdc-deputy-president-speech/` },
-  { title: 'Launch of the Free State Provincial Human Resource Development Council (FSPHRDC)', date: '25 November 2025', href: `${LIVE}/2025/11/25/launch-of-the-free-state-provincial-human-resource-development-council-fsphrdc/` },
-  { title: 'The HRDC Secretariat held a successful Human Resource Development Provincial Coordination Forum (HRDPCF) meeting at the Matthew Goniwe School of Leadership and Governance in Johannesburg, Gauteng Province', date: '25 November 2025', href: `${LIVE}/2025/11/25/the-hrdc-secretariat-held-a-successful-human-resource-development-provincial-coordination-forum-hrdpcf-meeting-at-the-matthew-goniwe-school-of-leadership-and-governance-in-johannesburg-gauteng-prov/` },
-  { title: 'The Human Resource Development Council Workshop on the Implementation of the Reconceptualised HRD Strategy and Master Skills Plan', date: '21 November 2025', href: `${LIVE}/2025/11/21/the-human-resource-development-council-workshop-on-the-implementation-of-the-reconceptualised-hrd-strategy-and-master-skills-plan/` },
-  { title: 'Limpopo Province hosted the Human Resource Development Provincial Coordinating Forum (HRDPF) 12 September 2025', date: '17 September 2025', href: `${LIVE}/2025/09/17/limpopo-province-hosted-the-human-resource-development-provincial-coordinating-forum-hrdpf-12-september-2025/` },
-  { title: 'The Conclusion of the Human Resource Development Council chaired by Deputy President', date: '10 September 2025', href: `${LIVE}/2025/09/10/the-conclusion-of-the-human-resource-development-council-chaired-by-deputy-president/` },
-]
-export const newsArchive = `${LIVE}/news-media/page/2/`
-
-// Reports category, newest first. Titles: verify. Links: TODO-CONTENT (add each report's URL).
-export const reports = [
-  { title: 'Final Science Pre-service Teacher Education Report', date: '6 October 2023' },
-  { title: 'HRDC Annual Report 2021-2022', date: '6 September 2023' },
-  { title: '4th HRDC Summit Report', date: '21 October 2021' },
-  { title: 'Annual Report 2019/2020', date: '16 March 2021' },
-  { title: 'Maths and Science', date: '14 February 2018' },
-  { title: 'Annual Report 2015/16', date: '18 April 2017' },
-  { title: 'Assessing the capacity of the District office...', date: '28 November 2014' },
-  { title: '20141114 PASHEPI Executive Report', date: '14 November 2014' },
-  { title: 'Report on Key Issues for Improving the delivery of Quality Basic Education', date: '1 October 2014' },
-  { title: '4. Final Report on Building teacher professionalism', date: '1 October 2014' },
-]
-export const reportsArchive = `${LIVE}/category/reports/page/2/`

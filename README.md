@@ -19,7 +19,10 @@ npm run build    # production build in dist/
 | Address, phone numbers, emails, copyright | `src/data/site.js` |
 | Homepage text | `src/data/home.js` |
 | Inner page text (About, Who We Are, Strategy, ...) | `src/data/pages.js` |
-| Staff, strategy PDFs, news, reports | `src/data/lists.js` |
+| Staff, strategy PDFs | `src/data/lists.js` |
+| News, reports, articles (generated from the WordPress API) | `src/data/posts.js` + `public/data/posts/*.json` |
+| Publications & Research documents (generated) | `src/data/documents.js` |
+| Conference and summit pages (generated) | `src/data/conferences.js` |
 | Images | `public/images/` (downloaded from the live site) |
 
 ## Filling in content
@@ -30,10 +33,14 @@ Search the project for `TODO-CONTENT` to find every item that still needs fillin
 
 ## Pages not rebuilt yet
 
-Summits, Conference, Articles, the Publications/Research "services" pages, the `/area/...` pages and the
-Terms/Privacy/Disclaimer pages still link to the live site (see `src/data/navigation.js`).
+The `/area/...` pages and the Terms/Privacy/Disclaimer pages still link to the live site
+(see `src/data/navigation.js`). The 4th HRDC Summit 2021 is a separate site and stays an outside link.
+
+Documents, videos and most gallery photos still load from `hrdcsa.org.za/wp-content/...` and the old
+summit folders. Copy those files across (or keep the old folders online) before WordPress is removed.
 
 ## Deploy
 
 `vercel.json` rewrites every path to `index.html`, so links such as `/about-us` work on Vercel.
-The contact form is left out until the client confirms how messages should be received.
+The contact forms send through Formspree: set `VITE_FORMSPREE_ID` in the Vercel project settings
+(see `.env.example`). Without it, pressing Send opens the visitor's email app addressed to the HRDC contacts.
