@@ -59,10 +59,10 @@ function Hero() {
           className="mx-auto mt-16 max-w-5xl rounded-3xl border border-slate-200/80 bg-white p-3 shadow-xl shadow-slate-900/5 md:p-4"
         >
           <div className="grid h-72 grid-cols-4 grid-rows-2 gap-3 md:h-96">
-            <img src={tiles[3].image} alt="" className="col-span-2 row-span-2 size-full rounded-2xl object-cover" />
+            <img src={tiles[2].image} alt="" className="col-span-2 row-span-2 size-full rounded-2xl object-cover" />
             <img src={tiles[0].image} alt="" className="col-span-2 size-full rounded-2xl object-cover" />
             <img src={tiles[1].image} alt="" className="size-full rounded-2xl object-cover" />
-            <img src={tiles[5].image} alt="" className="size-full rounded-2xl object-cover object-top" />
+            <img src={tiles[3].image} alt="" className="size-full rounded-2xl object-cover object-top" />
           </div>
         </motion.div>
       </div>
@@ -73,9 +73,9 @@ function Hero() {
 function Tiles() {
   return (
     <Section className="bg-surface">
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {tiles.map((tile, i) => (
-          <FadeUp key={i} delay={(i % 3) * 0.1} className="h-full">
+          <FadeUp key={i} delay={i * 0.1} className="h-full">
             <Link
               to={tile.link}
               className="group flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 transition-all duration-300 hover:border-brand-200 hover:shadow-xl"
@@ -130,7 +130,7 @@ function AboutBlock() {
       <div className="grid grid-cols-1 items-start gap-12 md:grid-cols-12">
         <div className="md:col-span-5 md:sticky md:top-28">
           <SectionHeading badge={about.heading} title={about.subtitle} />
-          <img src={tiles[5].image} alt="" className="mt-8 hidden h-72 w-full rounded-3xl object-cover md:block" />
+          <img src={tiles[3].image} alt="" className="mt-8 hidden h-72 w-full rounded-3xl object-cover md:block" />
         </div>
         <div className="space-y-4 md:col-span-7">
           {about.items.map((item, i) => (

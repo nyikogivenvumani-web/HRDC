@@ -7,15 +7,15 @@ export const hero = {
   titleAccent: 'of South Africa',
 }
 
-// The six slider tiles, in the live order. `link` = where READ MORE goes on the live site
-// (the first three go to About Us, the last three to The Strategy, including "ABOUT US").
+// The slider tiles, in the live order. `link` = where READ MORE goes on the live site.
+// The live slider repeats "WHAT WE DO" three times (a mistake by the previous developer);
+// the two repeats are removed here, at the user's request.
 export const tiles = [
   { image: '/images/home/who-we-are.jpg', heading: 'WHO ARE WE?', text: 'We are the Human Resource Development Council of South Africa (HRDC)', link: '/about-us' },
   { image: '/images/home/what-we-do.jpg', heading: 'WHAT WE DO', text: 'We aim to create an institutional synergy for human resource development in South Africa', link: '/about-us' },
-  { image: '/images/home/what-we-do-3.jpg', heading: 'WHAT WE DO', text: 'We aim to create an institutional synergy for human resource development in South Africa', link: '/about-us' },
   { image: '/images/home/hrdc.jpg', heading: 'HUMAN RESOURCE DEVELOPMENT', text: 'Our strategy has been aligned with increasing competition and the expansion of global production systems', link: '/the-strategy' },
-  { image: '/images/home/what-we-do-2.jpg', heading: 'WHAT WE DO', text: 'We aim to create an institutional synergy for human resource development in South Africa', link: '/the-strategy' },
-  { image: '/images/home/about-us.jpg', heading: 'ABOUT US', text: '', link: '/the-strategy' }, // no text on the live tile
+  // The live tile has no text and links to The Strategy; text and link changed at the user's request.
+  { image: '/images/home/about-us.jpg', heading: 'ABOUT US', text: 'We are the Human Resource Development Council of South Africa (HRDC), a national advisory body led and supervised by the office of the Deputy President of South Africa', link: '/about-us' },
 ]
 
 // The four cards under the slider. The live cards show excerpts that end in "…".
